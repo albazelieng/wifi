@@ -1,0 +1,11 @@
+{
+  "name": "wifi-academy",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test tests/calculators.test.js",
+    "check": "node --check app.js && node --check labs.js && node --check content.js && node --check calculators.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
